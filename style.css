@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+*{                                  /* Esse comando para aplicar essa alteração em todos campos */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;         /* Define a largura das bordas e o padding dentro das dimensões do elemento. */
+    font-family: "Poppins", sans-serif;
+}
+
+nav{
+    background-color: darkgreen;
+    padding: 20px 20px;
+    display: flex;                  /* Organiza os itens; deixa mais facil a estilização  */
+    justify-content:space-around;   /* Organiza os itens que haja um espaço igual entre eles, a borda, o primeiro e último item. */
+}
+
+.logo a{
+    text-decoration: none;          
+    color: #fff;                  
+    font-size: 45px;                
+    font-weight: 600;               
+}
+
+nav ul{
+    display: flex;                  /* Organiza os itens; deixa mais facil a estilização  */
+    align-items: center;
+    list-style: none;               /* Retira os pontos da lista */
+}
+
+li a{
+    text-decoration: none;          /* Retira as estilizações do texto */
+    color: #fff;
+    font-size: 30px;
+    padding: 8px 25px;
+}
+
+.banner{ 
+    width: 100%; 
+    padding: 10px 20px 20px 20px; 
+}
+
+.produtos{
+    list-style: none;               /* Retira os pontos da lista */
+    display: flex;                  /* Organiza os itens; deixa mais facil a estilização  */
+    flex-wrap: wrap;                /* Faz quebra de linha quando não tem mais espaço*/
+    justify-content: space-around;  /* Distribui os dados no flexbox; da espaço entre eles e posiciona nas extremidades. */
+}
+
+.produtos li{
+    padding: 15px;                  
+    width: 33%;                     
+    margin-bottom: 20px;            /* Espaço vazio abaixo do elemento, com 20 pixels de altura. */
+    text-align: center;             
+}
+
+.produtos img{
+    border: 3px solid #ddd;       /* Criando uma borda de estrutura solida e deixando com uma cor branco gelo*/
+    max-width: 100%;                /* Largura maxima da imagem dentro da borda */
+  }
+
+.produto-preco{
+    font-size: 20px;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.new{
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 30px;
+    margin-top: 20px;               /* Espaço vazio acima do elemento, com 20 pixels de altura. */
+}
+
+.new a{
+    color: darkgreen;
+}
+

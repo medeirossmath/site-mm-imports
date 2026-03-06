@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="stylesheet" href="contato.css">
+    <title>Contato</title>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <a href="index.html"> MM Imports </a>
+        </div>
+        <ul>
+            <li><a href="index.html"> Home </a></li>
+            <li><a href="contato.html"> Contact </a></li>
+        </ul>
+    </nav>
+        <img class="banner" src="imagens/banner1.jpg">
+
+    <div class="infos">
+
+        <fieldset>
+        <form>
+            <h2>Entre em contato conosco, faça seu pedido abaixo:</h2>
+            <p> <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" name="nome" required>
+            </p>
+    
+            <p> <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="seunome@dominio.com" required>
+            </p>
+    
+            <p> <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(DDD) 9XXXX-XXXX" required>
+            </p>
+    
+            <p> <label for="estado">Estado:</label>
+                <select name="estado" id="estado">
+                    <option value="1"></option>
+                    <option value="2">AC</option>
+                    <option value="3">AL</option>
+                    <option value="4">AM</option>
+                    <option value="5">BA</option>
+                    <option value="6">CE</option>
+                    <option value="7">DF</option>
+                    <option value="8">ES</option>
+                    <option value="9">GO</option>
+                    <option value="10">MA</option>
+                    <option value="11">MT</option>
+                    <option value="12">MS</option>
+                    <option value="13">MG</option>
+                    <option value="14">PA</option>
+                    <option value="15">PB</option>
+                    <option value="16">PR</option>
+                    <option value="17">PE</option>
+                    <option value="18">PI</option>
+                    <option value="19">RJ</option>
+                    <option value="20">RN</option>
+                    <option value="21">RS</option>
+                    <option value="22">RO</option>
+                    <option value="23">RR</option>
+                    <option value="24">SC</option>
+                    <option value="25">SP</option>
+                    <option value="26">SE</option>
+                    <option value="27">TO</option>
+                </select>
+            </p>
+    
+            <p> <label for="cidade">Cidade:</label>
+                <input type="text" id="cidade" name="cidade" required>
+            </p>
+            
+            <p> <label for="sexo">Sexo:</label> <br>
+                <input type="radio" name="sexo" value="1" id="sexo">Feminino <br>
+                <input type="radio" name="sexo" value="2" id="sexo">Masculino <br>
+                <input type="radio" name="sexo" value="3" id="sexo">Outros
+            </p>
+
+            <p> <label for="novidades">Deseja receber novidades por e-mail e Whatsapp?</label> </p>
+                <input type="radio" name="novidades" id="novidades">Sim, desejo! <br>
+                <input type="radio" name="novidades" id="novidades">Não, obrigado! <br>
+            
+            <button type="submit">Enviar</button>
+        </form>
+        </fieldset>
+
+        <table>
+            <caption>Tabela de Medidas</caption>
+                <tr>
+                    <th>Tamanho</th>
+                    <th>Busto</th>
+                    <th>Cintura</th>
+                    <th>Quadril</th>
+                </tr>
+                <tr>
+                    <td>S</td>
+                    <td>90-93 cm</td>
+                    <td>77-81 cm</td>
+                    <td>93-100 cm</td>
+                </tr>
+                <tr>
+                    <td>M</td>
+                    <td>97-101 cm</td>
+                    <td>85-89 cm</td>
+                    <td>101-108 cm</td>
+                </tr>
+                <tr>
+                    <td>L</td>
+                    <td>105-109 cm</td>
+                    <td>93-97 cm</td>
+                    <td>109-116 cm</td>
+                </tr>
+                <tr>
+                    <td>XL</td>
+                    <td>113-117	cm</td>
+                    <td>101-106 cm</td>
+                    <td>117-124 cm</td>
+                </tr>
+        </table>
+    </div>
+
+    </body>
+    </html>

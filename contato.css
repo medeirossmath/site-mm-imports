@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+nav{
+    background-color: darkgreen;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.logo a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 45px;
+    font-weight: 600;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+
+li a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 30px;
+    padding: 8px 25px;
+}
+
+.banner{
+    width: 100%;
+    padding: 10px 20px 20px 20px;
+}
+
+/* COPIEI A PARTE DE CIMA DO SITE PRINCIPAL 
+POIS É A MESMA ESTILIZAÇÃO */
+
+.infos{
+    padding: 10px 10px 10px 10px;
+    display: flex;
+    justify-content: space-around;
+}
+
+form{
+    padding: 10px 10px;
+}
+
+table{
+    border-collapse: collapse;
+    width: 50%;
+}
+
+th, td{
+    border: 1.5px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+caption{                        /* Estilização do titulo da tabela */
+    border: 2px solid black;
+    font-weight: bold;
+}
+
